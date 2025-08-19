@@ -1,0 +1,38 @@
+.venv
+test
+output
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+*.log
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# PyInstaller / builds
+build/
+dist/
+*.spec
+
+# Editors/OS
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Windows ADS artifacts
+*:Zone.Identifier
+
+# Secrets
+.env
+*.env
